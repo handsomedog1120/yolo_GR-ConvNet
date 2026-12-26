@@ -1,0 +1,264 @@
+[17:40:19] INFO - Device: cuda
+[17:40:19] INFO - Dataset size: 147
+[17:40:19] WARNING - Skipped 9 sample(s) with no grasp labels:
+[17:40:19] WARNING -    pcd0046cpos.txt
+[17:40:19] WARNING -    pcd0047cpos.txt
+[17:40:19] WARNING -    pcd0081cpos.txt
+[17:40:19] WARNING -    pcd0082cpos.txt
+[17:40:19] WARNING -    pcd0083cpos.txt
+[17:40:19] WARNING -    pcd0107cpos.txt
+[17:40:19] WARNING -    pcd0119cpos.txt
+[17:40:19] WARNING -    pcd0120cpos.txt
+[17:40:19] WARNING -    pcd0145cpos.txt
+[17:40:19] INFO - Train: 124 | Val: 14
+[17:40:19] INFO - Loading pretrained model: /home/zf/GR-ConvNet/robotic-grasping-master/trained-models/cornell-randsplit-rgbd-grconvnet3-drop1-ch32/epoch_19_iou_0.98
+[17:40:20] INFO - Optimizer: adam, lr=0.0001
+[17:40:20] INFO - === Epoch 01/30 ===
+[17:40:23] INFO - Epoch 00 | Batch 20 | Loss 0.0688
+[17:40:26] INFO - Epoch 00 | Batch 40 | Loss 0.1026
+[17:40:29] INFO - Epoch 00 | Batch 60 | Loss 0.0817
+[17:40:31] INFO - Epoch 00 | Batch 80 | Loss 0.1849
+[17:40:34] INFO - Epoch 00 | Batch 100 | Loss 0.1183
+[17:40:35] INFO - Train loss: 0.0880
+[17:40:35] INFO - Val: 9/14 = 0.6429  (val loss 0.0531)
+[17:40:35] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_00_iou_0.64
+[17:40:35] INFO - === Epoch 02/30 ===
+[17:40:38] INFO - Epoch 01 | Batch 20 | Loss 0.0897
+[17:40:41] INFO - Epoch 01 | Batch 40 | Loss 0.0898
+[17:40:44] INFO - Epoch 01 | Batch 60 | Loss 0.0605
+[17:40:47] INFO - Epoch 01 | Batch 80 | Loss 0.0710
+[17:40:50] INFO - Epoch 01 | Batch 100 | Loss 0.0652
+[17:40:50] INFO - Train loss: 0.0689
+[17:40:51] INFO - Val: 9/14 = 0.6429  (val loss 0.0817)
+[17:40:51] INFO - === Epoch 03/30 ===
+[17:40:54] INFO - Epoch 02 | Batch 20 | Loss 0.0540
+[17:40:57] INFO - Epoch 02 | Batch 40 | Loss 0.0788
+[17:40:59] INFO - Epoch 02 | Batch 60 | Loss 0.0701
+[17:41:02] INFO - Epoch 02 | Batch 80 | Loss 0.0370
+[17:41:05] INFO - Epoch 02 | Batch 100 | Loss 0.1011
+[17:41:06] INFO - Train loss: 0.0627
+[17:41:06] INFO - Val: 10/14 = 0.7143  (val loss 0.0618)
+[17:41:06] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_02_iou_0.71
+[17:41:06] INFO - === Epoch 04/30 ===
+[17:41:09] INFO - Epoch 03 | Batch 20 | Loss 0.0670
+[17:41:12] INFO - Epoch 03 | Batch 40 | Loss 0.0458
+[17:41:15] INFO - Epoch 03 | Batch 60 | Loss 0.0440
+[17:41:17] INFO - Epoch 03 | Batch 80 | Loss 0.0462
+[17:41:21] INFO - Epoch 03 | Batch 100 | Loss 0.0369
+[17:41:21] INFO - Train loss: 0.0598
+[17:41:21] INFO - Val: 9/14 = 0.6429  (val loss 0.0711)
+[17:41:21] INFO - === Epoch 05/30 ===
+[17:41:25] INFO - Epoch 04 | Batch 20 | Loss 0.0644
+[17:41:27] INFO - Epoch 04 | Batch 40 | Loss 0.0632
+[17:41:30] INFO - Epoch 04 | Batch 60 | Loss 0.0874
+[17:41:33] INFO - Epoch 04 | Batch 80 | Loss 0.0585
+[17:41:36] INFO - Epoch 04 | Batch 100 | Loss 0.0754
+[17:41:36] INFO - Train loss: 0.0586
+[17:41:37] INFO - Val: 11/14 = 0.7857  (val loss 0.0523)
+[17:41:37] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_04_iou_0.79
+[17:41:37] INFO - === Epoch 06/30 ===
+[17:41:40] INFO - Epoch 05 | Batch 20 | Loss 0.0965
+[17:41:42] INFO - Epoch 05 | Batch 40 | Loss 0.0406
+[17:41:45] INFO - Epoch 05 | Batch 60 | Loss 0.0381
+[17:41:47] INFO - Epoch 05 | Batch 80 | Loss 0.0652
+[17:41:51] INFO - Epoch 05 | Batch 100 | Loss 0.0604
+[17:41:51] INFO - Train loss: 0.0560
+[17:41:51] INFO - Val: 7/14 = 0.5000  (val loss 0.0602)
+[17:41:51] INFO - === Epoch 07/30 ===
+[17:41:54] INFO - Epoch 06 | Batch 20 | Loss 0.0563
+[17:41:57] INFO - Epoch 06 | Batch 40 | Loss 0.0708
+[17:42:00] INFO - Epoch 06 | Batch 60 | Loss 0.0631
+[17:42:02] INFO - Epoch 06 | Batch 80 | Loss 0.0398
+[17:42:05] INFO - Epoch 06 | Batch 100 | Loss 0.0843
+[17:42:06] INFO - Train loss: 0.0576
+[17:42:06] INFO - Val: 9/14 = 0.6429  (val loss 0.0700)
+[17:42:06] INFO - === Epoch 08/30 ===
+[17:42:09] INFO - Epoch 07 | Batch 20 | Loss 0.0923
+[17:42:12] INFO - Epoch 07 | Batch 40 | Loss 0.0405
+[17:42:15] INFO - Epoch 07 | Batch 60 | Loss 0.0660
+[17:42:17] INFO - Epoch 07 | Batch 80 | Loss 0.0602
+[17:42:21] INFO - Epoch 07 | Batch 100 | Loss 0.0593
+[17:42:21] INFO - Train loss: 0.0550
+[17:42:22] INFO - Val: 7/14 = 0.5000  (val loss 0.0536)
+[17:42:22] INFO - === Epoch 09/30 ===
+[17:42:25] INFO - Epoch 08 | Batch 20 | Loss 0.0536
+[17:42:27] INFO - Epoch 08 | Batch 40 | Loss 0.0469
+[17:42:30] INFO - Epoch 08 | Batch 60 | Loss 0.0560
+[17:42:33] INFO - Epoch 08 | Batch 80 | Loss 0.0364
+[17:42:36] INFO - Epoch 08 | Batch 100 | Loss 0.0727
+[17:42:36] INFO - Train loss: 0.0538
+[17:42:36] INFO - Val: 9/14 = 0.6429  (val loss 0.0552)
+[17:42:36] INFO - === Epoch 10/30 ===
+[17:42:39] INFO - Epoch 09 | Batch 20 | Loss 0.0529
+[17:42:42] INFO - Epoch 09 | Batch 40 | Loss 0.0549
+[17:42:44] INFO - Epoch 09 | Batch 60 | Loss 0.0417
+[17:42:47] INFO - Epoch 09 | Batch 80 | Loss 0.0508
+[17:42:50] INFO - Epoch 09 | Batch 100 | Loss 0.0427
+[17:42:50] INFO - Train loss: 0.0543
+[17:42:51] INFO - Val: 9/14 = 0.6429  (val loss 0.0373)
+[17:42:51] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_09_iou_0.64
+[17:42:51] INFO - === Epoch 11/30 ===
+[17:42:54] INFO - Epoch 10 | Batch 20 | Loss 0.0893
+[17:42:56] INFO - Epoch 10 | Batch 40 | Loss 0.0758
+[17:42:59] INFO - Epoch 10 | Batch 60 | Loss 0.0637
+[17:43:02] INFO - Epoch 10 | Batch 80 | Loss 0.0491
+[17:43:05] INFO - Epoch 10 | Batch 100 | Loss 0.0474
+[17:43:05] INFO - Train loss: 0.0524
+[17:43:05] INFO - Val: 9/14 = 0.6429  (val loss 0.0511)
+[17:43:05] INFO - === Epoch 12/30 ===
+[17:43:08] INFO - Epoch 11 | Batch 20 | Loss 0.0537
+[17:43:11] INFO - Epoch 11 | Batch 40 | Loss 0.0374
+[17:43:13] INFO - Epoch 11 | Batch 60 | Loss 0.0364
+[17:43:16] INFO - Epoch 11 | Batch 80 | Loss 0.0343
+[17:43:19] INFO - Epoch 11 | Batch 100 | Loss 0.0434
+[17:43:19] INFO - Train loss: 0.0511
+[17:43:20] INFO - Val: 9/14 = 0.6429  (val loss 0.0423)
+[17:43:20] INFO - === Epoch 13/30 ===
+[17:43:23] INFO - Epoch 12 | Batch 20 | Loss 0.0499
+[17:43:25] INFO - Epoch 12 | Batch 40 | Loss 0.0541
+[17:43:28] INFO - Epoch 12 | Batch 60 | Loss 0.0424
+[17:43:30] INFO - Epoch 12 | Batch 80 | Loss 0.0473
+[17:43:33] INFO - Epoch 12 | Batch 100 | Loss 0.0433
+[17:43:34] INFO - Train loss: 0.0498
+[17:43:34] INFO - Val: 9/14 = 0.6429  (val loss 0.0554)
+[17:43:34] INFO - === Epoch 14/30 ===
+[17:43:37] INFO - Epoch 13 | Batch 20 | Loss 0.0359
+[17:43:40] INFO - Epoch 13 | Batch 40 | Loss 0.0517
+[17:43:42] INFO - Epoch 13 | Batch 60 | Loss 0.0497
+[17:43:45] INFO - Epoch 13 | Batch 80 | Loss 0.0377
+[17:43:48] INFO - Epoch 13 | Batch 100 | Loss 0.0424
+[17:43:48] INFO - Train loss: 0.0519
+[17:43:49] INFO - Val: 11/14 = 0.7857  (val loss 0.0603)
+[17:43:49] INFO - === Epoch 15/30 ===
+[17:43:52] INFO - Epoch 14 | Batch 20 | Loss 0.0757
+[17:43:54] INFO - Epoch 14 | Batch 40 | Loss 0.0596
+[17:43:57] INFO - Epoch 14 | Batch 60 | Loss 0.0273
+[17:43:59] INFO - Epoch 14 | Batch 80 | Loss 0.0457
+[17:44:02] INFO - Epoch 14 | Batch 100 | Loss 0.0442
+[17:44:03] INFO - Train loss: 0.0502
+[17:44:03] INFO - Val: 10/14 = 0.7143  (val loss 0.0477)
+[17:44:03] INFO - === Epoch 16/30 ===
+[17:44:06] INFO - Epoch 15 | Batch 20 | Loss 0.0508
+[17:44:09] INFO - Epoch 15 | Batch 40 | Loss 0.0828
+[17:44:11] INFO - Epoch 15 | Batch 60 | Loss 0.0443
+[17:44:14] INFO - Epoch 15 | Batch 80 | Loss 0.0378
+[17:44:17] INFO - Epoch 15 | Batch 100 | Loss 0.0364
+[17:44:17] INFO - Train loss: 0.0489
+[17:44:18] INFO - Val: 12/14 = 0.8571  (val loss 0.0572)
+[17:44:18] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_15_iou_0.86
+[17:44:18] INFO - === Epoch 17/30 ===
+[17:44:21] INFO - Epoch 16 | Batch 20 | Loss 0.0415
+[17:44:23] INFO - Epoch 16 | Batch 40 | Loss 0.0573
+[17:44:26] INFO - Epoch 16 | Batch 60 | Loss 0.0379
+[17:44:28] INFO - Epoch 16 | Batch 80 | Loss 0.0443
+[17:44:31] INFO - Epoch 16 | Batch 100 | Loss 0.0702
+[17:44:32] INFO - Train loss: 0.0495
+[17:44:32] INFO - Val: 10/14 = 0.7143  (val loss 0.0607)
+[17:44:32] INFO - === Epoch 18/30 ===
+[17:44:35] INFO - Epoch 17 | Batch 20 | Loss 0.0702
+[17:44:38] INFO - Epoch 17 | Batch 40 | Loss 0.0371
+[17:44:40] INFO - Epoch 17 | Batch 60 | Loss 0.0518
+[17:44:43] INFO - Epoch 17 | Batch 80 | Loss 0.0892
+[17:44:46] INFO - Epoch 17 | Batch 100 | Loss 0.0542
+[17:44:46] INFO - Train loss: 0.0483
+[17:44:46] INFO - Val: 9/14 = 0.6429  (val loss 0.0473)
+[17:44:46] INFO - === Epoch 19/30 ===
+[17:44:49] INFO - Epoch 18 | Batch 20 | Loss 0.0321
+[17:44:52] INFO - Epoch 18 | Batch 40 | Loss 0.0517
+[17:44:55] INFO - Epoch 18 | Batch 60 | Loss 0.0435
+[17:44:57] INFO - Epoch 18 | Batch 80 | Loss 0.0623
+[17:45:00] INFO - Epoch 18 | Batch 100 | Loss 0.0390
+[17:45:01] INFO - Train loss: 0.0464
+[17:45:01] INFO - Val: 9/14 = 0.6429  (val loss 0.0648)
+[17:45:01] INFO - === Epoch 20/30 ===
+[17:45:04] INFO - Epoch 19 | Batch 20 | Loss 0.0600
+[17:45:07] INFO - Epoch 19 | Batch 40 | Loss 0.0509
+[17:45:09] INFO - Epoch 19 | Batch 60 | Loss 0.0514
+[17:45:12] INFO - Epoch 19 | Batch 80 | Loss 0.0728
+[17:45:15] INFO - Epoch 19 | Batch 100 | Loss 0.0563
+[17:45:15] INFO - Train loss: 0.0487
+[17:45:16] INFO - Val: 10/14 = 0.7143  (val loss 0.0575)
+[17:45:16] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_19_iou_0.71
+[17:45:16] INFO - === Epoch 21/30 ===
+[17:45:19] INFO - Epoch 20 | Batch 20 | Loss 0.0446
+[17:45:21] INFO - Epoch 20 | Batch 40 | Loss 0.0476
+[17:45:24] INFO - Epoch 20 | Batch 60 | Loss 0.0596
+[17:45:26] INFO - Epoch 20 | Batch 80 | Loss 0.0483
+[17:45:29] INFO - Epoch 20 | Batch 100 | Loss 0.0398
+[17:45:30] INFO - Train loss: 0.0469
+[17:45:30] INFO - Val: 8/14 = 0.5714  (val loss 0.0362)
+[17:45:30] INFO - === Epoch 22/30 ===
+[17:45:33] INFO - Epoch 21 | Batch 20 | Loss 0.0452
+[17:45:36] INFO - Epoch 21 | Batch 40 | Loss 0.0417
+[17:45:38] INFO - Epoch 21 | Batch 60 | Loss 0.0373
+[17:45:41] INFO - Epoch 21 | Batch 80 | Loss 0.0400
+[17:45:44] INFO - Epoch 21 | Batch 100 | Loss 0.0315
+[17:45:44] INFO - Train loss: 0.0465
+[17:45:45] INFO - Val: 13/14 = 0.9286  (val loss 0.0497)
+[17:45:45] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_21_iou_0.93
+[17:45:45] INFO - === Epoch 23/30 ===
+[17:45:48] INFO - Epoch 22 | Batch 20 | Loss 0.0493
+[17:45:50] INFO - Epoch 22 | Batch 40 | Loss 0.0611
+[17:45:53] INFO - Epoch 22 | Batch 60 | Loss 0.0510
+[17:45:55] INFO - Epoch 22 | Batch 80 | Loss 0.0440
+[17:45:58] INFO - Epoch 22 | Batch 100 | Loss 0.0421
+[17:45:59] INFO - Train loss: 0.0459
+[17:45:59] INFO - Val: 13/14 = 0.9286  (val loss 0.0433)
+[17:45:59] INFO - === Epoch 24/30 ===
+[17:46:02] INFO - Epoch 23 | Batch 20 | Loss 0.0488
+[17:46:05] INFO - Epoch 23 | Batch 40 | Loss 0.0770
+[17:46:07] INFO - Epoch 23 | Batch 60 | Loss 0.0487
+[17:46:10] INFO - Epoch 23 | Batch 80 | Loss 0.0258
+[17:46:13] INFO - Epoch 23 | Batch 100 | Loss 0.0501
+[17:46:13] INFO - Train loss: 0.0460
+[17:46:13] INFO - Val: 9/14 = 0.6429  (val loss 0.0409)
+[17:46:13] INFO - === Epoch 25/30 ===
+[17:46:16] INFO - Epoch 24 | Batch 20 | Loss 0.0597
+[17:46:19] INFO - Epoch 24 | Batch 40 | Loss 0.0523
+[17:46:22] INFO - Epoch 24 | Batch 60 | Loss 0.0437
+[17:46:24] INFO - Epoch 24 | Batch 80 | Loss 0.0439
+[17:46:27] INFO - Epoch 24 | Batch 100 | Loss 0.0449
+[17:46:27] INFO - Train loss: 0.0452
+[17:46:28] INFO - Val: 8/14 = 0.5714  (val loss 0.0472)
+[17:46:28] INFO - === Epoch 26/30 ===
+[17:46:31] INFO - Epoch 25 | Batch 20 | Loss 0.0386
+[17:46:33] INFO - Epoch 25 | Batch 40 | Loss 0.0473
+[17:46:36] INFO - Epoch 25 | Batch 60 | Loss 0.0667
+[17:46:38] INFO - Epoch 25 | Batch 80 | Loss 0.0408
+[17:46:42] INFO - Epoch 25 | Batch 100 | Loss 0.0450
+[17:46:42] INFO - Train loss: 0.0455
+[17:46:42] INFO - Val: 9/14 = 0.6429  (val loss 0.0474)
+[17:46:42] INFO - === Epoch 27/30 ===
+[17:46:45] INFO - Epoch 26 | Batch 20 | Loss 0.0522
+[17:46:48] INFO - Epoch 26 | Batch 40 | Loss 0.0386
+[17:46:50] INFO - Epoch 26 | Batch 60 | Loss 0.0497
+[17:46:53] INFO - Epoch 26 | Batch 80 | Loss 0.0369
+[17:46:56] INFO - Epoch 26 | Batch 100 | Loss 0.0561
+[17:46:56] INFO - Train loss: 0.0483
+[17:46:57] INFO - Val: 10/14 = 0.7143  (val loss 0.0723)
+[17:46:57] INFO - === Epoch 28/30 ===
+[17:47:00] INFO - Epoch 27 | Batch 20 | Loss 0.0480
+[17:47:02] INFO - Epoch 27 | Batch 40 | Loss 0.0214
+[17:47:05] INFO - Epoch 27 | Batch 60 | Loss 0.0571
+[17:47:07] INFO - Epoch 27 | Batch 80 | Loss 0.0837
+[17:47:10] INFO - Epoch 27 | Batch 100 | Loss 0.0456
+[17:47:11] INFO - Train loss: 0.0465
+[17:47:11] INFO - Val: 11/14 = 0.7857  (val loss 0.0470)
+[17:47:11] INFO - === Epoch 29/30 ===
+[17:47:14] INFO - Epoch 28 | Batch 20 | Loss 0.0352
+[17:47:17] INFO - Epoch 28 | Batch 40 | Loss 0.0587
+[17:47:19] INFO - Epoch 28 | Batch 60 | Loss 0.0456
+[17:47:22] INFO - Epoch 28 | Batch 80 | Loss 0.0279
+[17:47:25] INFO - Epoch 28 | Batch 100 | Loss 0.0285
+[17:47:25] INFO - Train loss: 0.0447
+[17:47:26] INFO - Val: 12/14 = 0.8571  (val loss 0.0483)
+[17:47:26] INFO - === Epoch 30/30 ===
+[17:47:29] INFO - Epoch 29 | Batch 20 | Loss 0.0509
+[17:47:31] INFO - Epoch 29 | Batch 40 | Loss 0.0754
+[17:47:34] INFO - Epoch 29 | Batch 60 | Loss 0.0346
+[17:47:36] INFO - Epoch 29 | Batch 80 | Loss 0.0483
+[17:47:40] INFO - Epoch 29 | Batch 100 | Loss 0.0502
+[17:47:40] INFO - Train loss: 0.0441
+[17:47:40] INFO - Val: 12/14 = 0.8571  (val loss 0.0417)
+[17:47:40] INFO - Saved /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder/epoch_29_iou_0.86
+[17:47:40] INFO - Done. Best val IoU accuracy: 0.9286. Checkpoints in /home/zf/GR-ConvNet/robotic-grasping-master/logs/261226_1740_cube_cylinder
