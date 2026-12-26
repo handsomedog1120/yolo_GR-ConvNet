@@ -19,12 +19,13 @@
 - 需同时 source 相机所在工作空间与 YOLO 检测节点所在工作空间（脚本内已按本机路径配置，按实际修改）
 
 ## 预训练权重与微调模型
-- **自训微调模型已随仓库提供**：`trained-models/finetuned/cube_cylinder_epoch_29_iou_0.67`
-  （基于 Cornell 预训练权重，在自定义 cube 数据上微调，验证 IoU 0.67）。可直接用于实时检测：
+- **自训微调模型已随仓库提供**：`trained-models/finetuned/261226_1918_cube_cylinder/`
+  包含 8 个 epoch checkpoint、训练参数 `commandline_args.json` 和完整日志 `log`
+  （基于 Cornell 预训练权重在自定义 cube 数据上微调，最佳验证 IoU 0.67）。可直接用于实时检测，
+  `--model` 传目录会自动选 IoU 最高的 checkpoint：
   ```bash
-  ./run_yolo_grconvnet.sh --model trained-models/finetuned/cube_cylinder_epoch_29_iou_0.67
+  ./run_yolo_grconvnet.sh --model trained-models/finetuned/261226_1918_cube_cylinder
   ```
-  训练参数见同目录 `commandline_args.json`。
 - **72MB 的原版预训练权重不含在仓库中**。若要从头微调，请从原作者仓库下载后放到 `trained-models/` 下：
   ```bash
   mkdir -p trained-models/cornell-randsplit-rgbd-grconvnet3-drop1-ch32
