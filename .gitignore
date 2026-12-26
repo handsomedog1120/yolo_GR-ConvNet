@@ -110,6 +110,7 @@ saved_data/
 
 *.pyc
 
-# 训练产物与大模型权重（不入库）
+# 训练产物与预训练权重（不入库），仅放行自训微调模型
 logs/
-trained-models/
+trained-models/*
+!trained-models/finetuned/

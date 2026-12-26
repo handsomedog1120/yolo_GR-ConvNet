@@ -18,14 +18,19 @@
 - ROS Noetic：`export PYTHONPATH=/opt/ros/noetic/lib/python3/dist-packages`
 - 需同时 source 相机所在工作空间与 YOLO 检测节点所在工作空间（脚本内已按本机路径配置，按实际修改）
 
-## 预训练权重
-仓库不含 72MB 的预训练权重。请从原作者仓库下载后放到 `trained-models/` 下：
-```bash
-# 例如 Cornell RGB-D 预训练模型
-mkdir -p trained-models/cornell-randsplit-rgbd-grconvnet3-drop1-ch32
-# 将 epoch_19_iou_0.98 放入该目录
-```
-完整权重见 https://github.com/skumra/robotic-grasping/tree/master/trained-models 。
+## 预训练权重与微调模型
+- **自训微调模型已随仓库提供**：`trained-models/finetuned/cube_cylinder_epoch_29_iou_0.67`
+  （基于 Cornell 预训练权重，在自定义 cube 数据上微调，验证 IoU 0.67）。可直接用于实时检测：
+  ```bash
+  ./run_yolo_grconvnet.sh --model trained-models/finetuned/cube_cylinder_epoch_29_iou_0.67
+  ```
+  训练参数见同目录 `commandline_args.json`。
+- **72MB 的原版预训练权重不含在仓库中**。若要从头微调，请从原作者仓库下载后放到 `trained-models/` 下：
+  ```bash
+  mkdir -p trained-models/cornell-randsplit-rgbd-grconvnet3-drop1-ch32
+  # 将 epoch_19_iou_0.98 放入该目录
+  ```
+  完整权重见 https://github.com/skumra/robotic-grasping/tree/master/trained-models 。
 
 ## 快速开始
 ```bash
