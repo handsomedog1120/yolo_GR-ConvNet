@@ -20,6 +20,7 @@ Output per sample <stem>cpos.txt (same dir as <stem>r.png / <stem>d.tiff):
 
 Controls:
     drag left mouse : draw a grasp rectangle (long axis = drag direction)
+    S               : add orthogonal (+90 deg) grasp partner for last rectangle (for square cubes)
     A / Left        : previous image
     D / Right       : next image
     Z               : undo last grasp on this image
@@ -179,7 +180,11 @@ class Labeler(QMainWindow):
         vis = self.rgb.copy()
         for center, angle, length, width in self.grasps:
             poly = grasp_to_poly(center, angle, length, width)
-            cv2.polylines(vis, [poly], True, (0, 255, 255), 2, cv2.LINE_AA)
+            cv2.line(vis, tuple(poly[0]), tuple(poly[1]), (0, 255, 255), 2, cv2.LINE_AA)
+            cv2.line(vis, tuple(poly[2]), tuple(poly[3]), (0, 255, 255), 2, cv2.LINE_AA)
+            # Highlight the two parallel gripper finger plates in orange
+            cv2.line(vis, tuple(poly[0]), tuple(poly[3]), (255, 140, 0), 3, cv2.LINE_AA)
+            cv2.line(vis, tuple(poly[1]), tuple(poly[2]), (255, 140, 0), 3, cv2.LINE_AA)
             cv2.circle(vis, (int(center[1]), int(center[0])), 3, (0, 255, 255), -1)
         # preview active drag
         c = self.canvas
@@ -206,7 +211,7 @@ class Labeler(QMainWindow):
         qimg = QImage(disp.data, sw, sh, sw * 3, QImage.Format_RGB888)
         self.canvas.setPixmap(QPixmap.fromImage(qimg))
         self.status.showMessage(
-            "Image %d/%d  %s  |  grasps: %d  |  drag=grasp axis, A/D=nav, Z=undo, C=clear, Q=quit"
+            "Image %d/%d  %s  |  grasps: %d  |  drag=grasp axis, S=+90deg cube pair, A/D=nav, Z=undo, C=clear, Q=quit"
             % (self.idx + 1, len(self.files), os.path.basename(self.files[self.idx]),
                len(self.grasps)))
 
@@ -229,6 +234,13 @@ class Labeler(QMainWindow):
             self.load(self.idx - 1)
         elif k in (Qt.Key_D, Qt.Key_Right):
             self.load(self.idx + 1)
+        elif k == Qt.Key_S:
+            if self.grasps:
+                center, ang, length, width = self.grasps[-1]
+                orth = float(((ang + np.pi / 2.0 + np.pi / 2.0) % np.pi) - np.pi / 2.0)
+                self.grasps.append((center.copy(), orth, length, width))
+                save_grasps(self.cpos_for(self.files[self.idx]), self.grasps)
+                self.redraw()
         elif k == Qt.Key_Z:
             if self.grasps:
                 self.grasps.pop()

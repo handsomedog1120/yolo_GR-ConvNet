@@ -1,0 +1,23 @@
+{
+  "dataset": "cornell",
+  "dataset_path": "/home/zf/grasp_dataset",
+  "pretrained": "/home/zf/GR-ConvNet/robotic-grasping-master/trained-models/cornell-randsplit-rgbd-grconvnet3-drop1-ch32/epoch_19_iou_0.98",
+  "input_size": 224,
+  "split": 0.9,
+  "ds_shuffle": true,
+  "no_continuous_rotate": false,
+  "symmetric_sessions": "cube",
+  "anchor_weight": 0.0001,
+  "encoder_lr_scale": 0.25,
+  "num_workers": 4,
+  "batch_size": 8,
+  "epochs": 20,
+  "batches_per_epoch": 40,
+  "lr": 0.0001,
+  "optim": "adam",
+  "iou_threshold": 0.25,
+  "description": "cube_cylinder_v2",
+  "logdir": "/home/zf/GR-ConvNet/robotic-grasping-master/logs",
+  "seed": 123,
+  "cpu": false
+}

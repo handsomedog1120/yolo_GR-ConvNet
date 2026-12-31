@@ -11,7 +11,7 @@ class GraspDatasetBase(torch.utils.data.Dataset):
     """
 
     def __init__(self, output_size=224, include_depth=True, include_rgb=False, random_rotate=False,
-                 random_zoom=False, input_only=False):
+                 random_zoom=False, input_only=False, continuous_rotate=False):
         """
         :param output_size: Image output size in pixels (square)
         :param include_depth: Whether depth image is included
@@ -19,9 +19,11 @@ class GraspDatasetBase(torch.utils.data.Dataset):
         :param random_rotate: Whether random rotations are applied
         :param random_zoom: Whether random zooms are applied
         :param input_only: Whether to return only the network input (no labels)
+        :param continuous_rotate: Sample rotation uniformly from [-pi, pi) instead of 90-deg multiples
         """
         self.output_size = output_size
         self.random_rotate = random_rotate
+        self.continuous_rotate = continuous_rotate
         self.random_zoom = random_zoom
         self.input_only = input_only
         self.include_depth = include_depth
@@ -50,8 +52,11 @@ class GraspDatasetBase(torch.utils.data.Dataset):
 
     def __getitem__(self, idx):
         if self.random_rotate:
-            rotations = [0, np.pi / 2, 2 * np.pi / 2, 3 * np.pi / 2]
-            rot = random.choice(rotations)
+            if self.continuous_rotate:
+                rot = float(np.random.uniform(-np.pi, np.pi))
+            else:
+                rotations = [0, np.pi / 2, 2 * np.pi / 2, 3 * np.pi / 2]
+                rot = random.choice(rotations)
         else:
             rot = 0.0
 
